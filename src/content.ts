@@ -194,10 +194,11 @@ export const story = {
       body: 'On the twelfth of December we begin the rest of our lives, and we want you there.',
       tone: 'sage-150',
       photo: {
-        src: `${MEDIA}/gallery-pre-wedding-02-square.webp`,
-        width: 1000,
-        height: 1000,
-        alt: 'Emmanuel in a cream suit, from the pre-wedding shoot',
+        src: `${MEDIA}/story-ch3-emmanuel-tuxedo.webp`,
+        width: 962,
+        height: 1280,
+        alt: 'Emmanuel in a black tuxedo and bow tie, smiling, from the pre-wedding shoot',
+        focus: '48% 50%',
         label: 'Photo · pre-wedding',
         pair: {
           src: `${MEDIA}/story-ch3-pre-wedding.webp`,
