@@ -30,6 +30,8 @@ type Props = {
   labelStyle?: 'plain' | 'pill'
   ornament?: boolean
   loop?: string | null
+  /** CSS object-position, to keep faces in frame when cropped. */
+  focus?: string
   className?: string
 }
 
@@ -47,6 +49,7 @@ export function PhotoFrame({
   labelStyle = 'plain',
   ornament = false,
   loop,
+  focus,
   className,
 }: Props) {
   const frame = cx('relative overflow-hidden', shapes[shape], tones[tone], className)
@@ -64,6 +67,7 @@ export function PhotoFrame({
           loading={priority ? 'eager' : 'lazy'}
           decoding="async"
           {...(priority ? { fetchpriority: 'high' } : {})}
+          style={focus ? { objectPosition: focus } : undefined}
           className="absolute inset-0 h-full w-full object-cover"
         />
         {loop && (

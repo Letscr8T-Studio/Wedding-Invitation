@@ -117,6 +117,7 @@ export function Hero({ ready }: { ready: boolean }) {
               shape="arch"
               ratio="4 / 5.4"
               src={hero.photo.src}
+              focus={hero.photo.focus}
               alt={hero.photo.alt}
               label={hero.photo.label}
               labelStyle="pill"

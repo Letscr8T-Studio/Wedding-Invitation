@@ -124,10 +124,11 @@ export const hero = {
   placeLabel: event.city,
   place: venue.name,
   photo: {
-    src: `${MEDIA}/hero-couple-ring.webp`,
-    width: 720,
+    src: `${MEDIA}/hero-couple-white.webp`,
+    width: 853,
     height: 1280,
-    alt: 'Emmanuel holding Mary’s hand as they look at her engagement ring',
+    focus: '50% 22%',
+    alt: 'Emmanuel in a dark suit and Mary in white with a fascinator and calla lilies, smiling together',
     label: 'Couple portrait',
   } satisfies Photo,
   seal: { script: 'Save', caption: 'the date' },
@@ -256,9 +257,9 @@ export const gallery = {
     { id: 'video', label: 'Films' },
   ],
   // Order + spans tile flush at 2 columns (phones) and 4 columns (desktop):
-  // [ring ][  film  ][hands]
-  // [ring ][  film  ][hands]
-  // [cake ][ behind ][look ]
+  // [ring ][  film  ][embrace]
+  // [ring ][  film  ][embrace]
+  // [cake ][ behind ][walking]
   items: [
     {
       id: 'ring',
@@ -291,16 +292,16 @@ export const gallery = {
       videoPoster: `${MEDIA}/engagement-film-vertical-poster.jpg`,
     },
     {
-      id: 'hands',
+      id: 'embrace',
       kind: 'photo',
-      label: 'Proposal night',
-      alt: 'Emmanuel and Mary holding hands and smiling, rose petals at their feet',
+      label: 'Pre-wedding',
+      alt: 'Emmanuel holding Mary close as they gaze at each other, her calla lilies between them',
       tone: 'sage-300',
       rows: 4,
       cols: 1,
-      src: `${MEDIA}/story-ch2-proposal-night.webp`,
-      width: 662,
-      height: 1241,
+      src: `${MEDIA}/gallery-embrace-tall.webp`,
+      width: 854,
+      height: 1280,
       loop: null,
       videoUrl: null,
       videoPoster: null,
@@ -336,15 +337,15 @@ export const gallery = {
       videoPoster: `${MEDIA}/gallery-behind-the-scenes-loop-poster.jpg`,
     },
     {
-      id: 'look',
+      id: 'walking',
       kind: 'photo',
-      label: 'Proposal night',
-      alt: 'Emmanuel and Mary looking down at her engagement ring together',
+      label: 'Pre-wedding',
+      alt: 'Emmanuel and Mary walking side by side, smiling back at the camera, Mary holding white calla lilies',
       tone: 'sage-150',
       rows: 2,
       cols: 1,
-      src: `${MEDIA}/hero-couple-ring.webp`,
-      width: 720,
+      src: `${MEDIA}/gallery-walking-bouquet.webp`,
+      width: 853,
       height: 1280,
       focus: '50% 30%',
       loop: null,
